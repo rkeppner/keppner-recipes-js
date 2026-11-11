@@ -13,6 +13,7 @@ Stew is a regular weeknight dinner in our house, but this fancies it up a bit by
 
 ### Ingredients
 
+- 1 pound potatoes, peeled and diced
 - 5 tablespoons butter
 - 1 medium onion, diced finely
 - 2 stalks celery, diced finely
@@ -28,7 +29,6 @@ Stew is a regular weeknight dinner in our house, but this fancies it up a bit by
 - 1 cup whole milk
 - dark meat from 1 rotisserie chicken, chopped
 - 12 ounce bag frozen peas and carrots
-- 1 pound potatoes, peeled and diced
 - 1 box puff pastry, thawed
 
 ### Directions
