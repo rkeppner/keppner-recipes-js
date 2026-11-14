@@ -30,11 +30,11 @@ Pad Thai used to be one of my favorite take out dishes, but at over $13 just for
 
 #### Sauce Ingredients
 
+- 1 tablespoon sucralose
 - 1 tablespoon fish sauce
 - 1 teaspoon soy sauce
-- 1 tablespoon sucralose
-- 2 teaspoons tamarind concentrate
 - 1 tablespoon ketchup
+- 1 teaspoon tamarind concentrate
 - 1/4 teaspoon chili flakes
 
 ### Directions
