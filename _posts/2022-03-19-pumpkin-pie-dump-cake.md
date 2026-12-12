@@ -13,14 +13,14 @@ I ran into this at a Halloween pot luck and loved it so much I practically deman
 
 #### Pie Filling
 
-- 29 ounce can pumpkin
-- 3 cups evaporated milk
 - 1 1/2 cups granulated sugar
-- 4 large eggs
 - 1 teaspoon salt
 - 2 teaspoons cinnamon
 - 1 teaspoon ground ginger
 - 1/2 teaspoon ground cloves
+- 4 large eggs
+- 29 ounce can pumpkin
+- 3 cups evaporated milk
 
 #### Cake Topping
 
