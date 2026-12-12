@@ -13,14 +13,18 @@ I’ve been making a [larger version of homemade mac and cheese]({% post_url "20
 
 - 1 cup milk
 - 1/2 teaspoons sodium citrate
+- Dash cajun seasoning
+- Dash granulated garlic
+- Dash granulated onion
+- Dash ground mustard
 - 1 tablespoons butter
-- 1/2 cup elbow macaroni
-- 2 slices American cheese
-- 50 grams (about 1/2 cup) grated sharp cheddar cheese
+- 1/3 cup elbow macaroni
+- 1 slice American cheese, torn into pieces
+- 25 grams (about 1/4 cup) grated sharp cheddar cheese
 
 ### Directions
 
-1. In a cold saucepan, add milk and sodium citrate and stir to combine. Add butter, then heat over medium heat until it reaches a simmer.
-1. Add macaroni and cook stirring often until tender, following package instructions.
+1. In a cold saucepan, add milk, sodium citrate, and spices, and stir to combine. Add butter, then heat over medium heat until it reaches a simmer.
+1. Add macaroni and cook stirring often until fully tender; do not undercook.
 1. Reduce heat to lowest setting and add cheeses, stirring until melted and smooth and pasta is evenly coated. Adjust seasoning as desired. Let cool to thicken before serving.
 1. Optionally top with bacon bits or panko toasted in butter.
