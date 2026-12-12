@@ -23,3 +23,4 @@ I’ve been making a [larger version of homemade mac and cheese]({% post_url "20
 1. In a cold saucepan, add milk and sodium citrate and stir to combine. Add butter, then heat over medium heat until it reaches a simmer.
 1. Add macaroni and cook stirring often until tender, following package instructions.
 1. Reduce heat to lowest setting and add cheeses, stirring until melted and smooth and pasta is evenly coated. Adjust seasoning as desired. Let cool to thicken before serving.
+1. Optionally top with bacon bits or panko toasted in butter.
