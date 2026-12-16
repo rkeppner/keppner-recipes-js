@@ -3,7 +3,7 @@ layout: post
 title: 'Loaded Baked Potato Soup'
 date: 2025-12-14
 image:
-categories:
+categories: Soup
 permalink: /recipes/loaded-baked-potato-soup.html
 ---
 
