@@ -3,7 +3,7 @@ layout: post
 title: 'Ethiopian Green Salad (Salata)'
 date: 2026-06-08
 image:
-categories: Ethiopian
+categories: Ethiopian Salad
 permalink: /recipes/ethiopian-green-salad.html
 servings: 2
 calories: 60
