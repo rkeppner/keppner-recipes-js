@@ -33,6 +33,7 @@ I love burnt ends, but I don’t have a smoker. That, and buying a whole brisket
 ### Directions
 
 1. Preheat oven to 300°F.
+1. Mix together the dry rub ingredients in a small bowl. Set aside.
 1. In a large bowl, squeeze yellow mustard and pour liquid smoke over beef cubes, and toss to coat evenly.
 1. Sprinkle dry rub over beef cubes and toss again. Let sit at room temperature for 30 minutes.
 1. Line a baking sheet with foil and place a wire rack on top. Spread beef cubes in a single layer on sheet. Cover with foil.
