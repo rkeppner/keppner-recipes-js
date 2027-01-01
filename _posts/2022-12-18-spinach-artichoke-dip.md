@@ -7,7 +7,7 @@ categories: Appetizer
 permalink: /recipes/spinach-artichoke-dip.html
 ---
 
-I love this stuff at Applebee's, but the version I used to make, based on sour cream, just wasn’t very close. My mother brought this version that she got from my sister-in-law to a family function, and I begged the recipe from her. It’s a real crowd pleaser.
+I love this stuff at Applebee's, but the version I used to make, based on sour cream, just wasn’t very close. My mother brought this version that she got from my sister-in-law to a family function, and I begged the recipe from her.
 
 ### Ingredients
 
@@ -15,8 +15,8 @@ I love this stuff at Applebee's, but the version I used to make, based on sour c
 - 2 cloves garlic, grated
 - 1 16-ounce can of artichoke hearts, drained and roughly chopped
 - 10-ounce package of frozen, chopped spinach, thawed and drained
-- 1/3 cup Parmesan cheese, grated
-- 1 cup Mozzarella cheese, grated
+- 1/3 cup (22 grams) Parmesan cheese, grated
+- 1 cup (134 grams) Mozzarella cheese, grated
 - 16 ounce jar prepared Alfredo sauce
 - dash of Cajun seasoning
 
