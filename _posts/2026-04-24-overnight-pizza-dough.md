@@ -30,7 +30,7 @@ This is a higher hydration pizza dough, similar to my [Lazy Man Pizza Crust]({% 
 1. Add remaining flour and mix with stiff spatula until completely combined. Cover bowl and let rest at room temperature for 30 minutes.
 1. Give dough another quick mix with spatula. Cover and let ferment at room temperature for 18–24 hours.
 1. 3 hours before baking, transfer dough onto floured surface; form into ball and drop into lightly oiled container. Cover and let rest again at room temperature.
-1. Preheat oven to maximum heat (e.g. 500 or 550 degrees). If using pizza stone or steel, preheat it as well.
+1. Preheat oven to maximum heat (e.g. 500 or 550ºF). If using pizza stone or steel, preheat it as well.
 1. Drop proofed dough ball into semolina flour bath and begin shaping it by hand; it will be very sticky. If dough resists stretching, let it rest for few minutes and try again.
 1. Place on pizza peel covered with parchment paper. Add sauce, cheese, and toppings as desired.
-1. Slide pizza onto preheated steel, stone, or pan. Bake until bottom is crisp and shows dark brown “leopard” spots. Remove to cooling rack until cool enough to cut.
+1. Slide pizza onto preheated steel, stone, or pan. After 5 minutes or so, use peel to remove parchment paper. Bake until bottom is crisp and shows dark brown “leopard” spots. Remove to cooling rack with peel until cool enough to cut.
