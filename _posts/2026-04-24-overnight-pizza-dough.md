@@ -9,7 +9,7 @@ servings: 1
 calories: 148
 ---
 
-This is a higher hydration pizza dough, similar to my [Lazy Man Pizza Crust]({% post_url "2021-07-22-lazy-man-pizza-crust" %}), but with a more open crumb and lighter texture. It’s more trouble to work with, though; the dough is very sticky and requires practice to stretch. This recipe is for a personal size pizza, though it can be doubled for a regular small.
+This is a higher hydration pizza dough, similar to my [Lazy Man Pizza Crust]({% post_url "2021-07-22-lazy-man-pizza-crust" %}), but with a more open crumb and lighter texture. It’s more trouble to work with, though; the dough is very sticky and requires practice to stretch. This recipe is for a personal size pizza, though it can be doubled for a regular small, tripled for a medium, or quadrupled for a large.
 
 ### Ingredients
 
